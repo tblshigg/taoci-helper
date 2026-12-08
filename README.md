@@ -2,6 +2,8 @@
 
 给准备**保研**、**申请博士**或**申请海外研究生**的同学用的申请管理工具。
 
+**在线使用：<https://tblshigg.github.io/taoci-helper/>**（电脑和手机都可以直接打开；接入 Gmail 需要自己的客户端 ID，见[接入 Gmail](#接入-gmail)）
+
 > 套磁：在申请前主动给多位导师发邮件建立联系，看看谁的研究方向和自己最契合，再决定选哪位老师。
 
 联系的老师一多，就很容易记不清“谁回了、谁没回、上次聊到哪”；申请的学校一多，又要同时盯着排名、网申、截止日期和结果。套磁助手把每一位老师、每一所学校和你们之间的每一封邮件放在一个页面里：左边是列表，点开右边就是详情和邮件往来。
@@ -156,8 +158,8 @@
 需要一个本地静态服务器（Google 登录要求页面有网址，不能直接双击 `index.html`）。装了 Python 的话：
 
 ```bash
-git clone https://github.com/<你的用户名>/<仓库名>.git
-cd <仓库名>
+git clone https://github.com/tblshigg/taoci-helper.git
+cd taoci-helper
 python -m http.server 8000
 ```
 
